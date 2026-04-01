@@ -1,0 +1,15 @@
+# Ignore all CSV datasets
+*.csv
+*.xlsx
+
+# Ignore the trained model (it's a binary file)
+*.pkl
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+
+# Ignore large log files
+*.log
