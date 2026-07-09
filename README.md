@@ -59,5 +59,5 @@ Instead of raw image processing, we engineered a **6-Dimensional Feature Vector*
 - **Distributed Reliability:** The system uses ensemble majority voting to prevent "jumpy" false-positive trips.
 
 ## 👥 Team: Ground Zero
-- **Hardware & Embedded:** Harshini S & Dhanya P
-- **Data Science & ML:** Immanuel A & Harshini Ashok
+- **Hardware & Embedded:** Harshini Ashok & Dhanya P
+- **Data Science & ML:** Immanuel A & Harshini Saughandhika P
